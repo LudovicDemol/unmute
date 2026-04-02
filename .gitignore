@@ -9,7 +9,6 @@ recordings/
 /voices/
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -24,3 +23,9 @@ certs/
 volumes/
 CLAUDE.md
 .claude/settings.local.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
