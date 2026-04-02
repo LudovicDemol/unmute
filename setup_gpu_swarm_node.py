@@ -4,6 +4,8 @@ import time
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def get_all_uuids() -> list[str]:
     return (
         subprocess.check_output(
